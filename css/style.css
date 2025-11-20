@@ -1,0 +1,611 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+     box-sizing: border-box;
+     outline: 0;
+}
+html{
+    -webkit-text-size-adjust:100% ;
+    -ms-text-size-adjust: 100%;
+    font-size: 10px;
+    -webkit-tap-highlight-color: transparent;
+}
+html,body{
+    font-family: 'Roboto' ,sans-serif , Arial;
+    font-size: 14px;
+    color: #242424 ;
+    font-weight: 400;
+}
+.container{
+  width: 1100px;
+ margin: 0px auto;
+ display: table;
+}
+.width-100{
+width: 100%;
+float: left;
+}
+.width-50{
+width: 50%;
+float: left;
+}
+.width-25{
+width: 25%;
+float: left;
+}
+.width-75{
+width: 75%;
+float: left;
+}
+.width-33{
+width: 33%;
+float: left;
+}
+.width-66{
+width: 66%;
+float: left;
+}
+.width-25{
+width: 25%;
+float: left;
+
+}
+.main-section{
+width: 100%;
+float: left;
+padding-top: 70px;
+padding-bottom: 70px;
+}
+.mt-20{
+margin-top: 20px;
+}
+.mt-30{
+margin-top: 30px;
+
+}
+
+/*top header section starts*/
+.header{
+background-color: #1f6113;
+}
+.head-left ul{
+list-style: none;
+float: left;
+}
+.head-left ul li{
+border-right: 1px solid rgba(255, 255, 255, .3);
+ border-left: 1px solid rgba(255, 255, 255, .3);
+ float: left;
+ padding: 15px;
+color: white;
+}
+.head-left ul li a{
+color: white; 
+text-decoration: none;
+}
+.notification{
+padding-top: 17px;
+ color: white;
+}
+.notification span img{
+padding-top: 17px;
+color: white;
+}
+.notification span{
+padding-right: 5px;
+}
+.head-right ul{
+list-style: none;
+ float: right;
+}
+.head-right ul li{
+border-right: 1px solid rgba(255, 255, 255, .3);
+ border-left: 1px solid rgba(255, 255, 255, .3);
+ float: left;
+ padding: 15px;
+color: white;
+}
+.head-right ul li a{
+color: white; 
+text-decoration: none;
+
+}
+.head-span img{
+height: 14px;
+width: 30px;
+}
+/*top header section ends*/
+/*menu header section starts*/
+.logo{
+padding-top: 5px;
+padding-bottom: 5px;
+}
+.logo img{
+height: 50px;
+}
+.head-menu{
+padding-top: 25px;
+ padding-bottom: 12px;
+}
+.head-menu ul{
+list-style: none;
+ float: right;
+font-size: 14px;
+}
+.head-menu ul li{
+float: left;
+padding-left: 20px;
+}
+.head-menu ul li a{
+color: #4a4a4a;
+ text-decoration: none;
+font-size: 17px;
+font-weight: bold;
+}
+/*menu header section ends*/
+/*banner header section Starts*/
+.main-banner{
+    width: 100%;
+    height: 600px;
+}
+/*bannerg header section ends*/
+ /*main-banner section starts*/
+ .heading-text{
+color: #064727;
+    font-size: 28px;
+    line-height: 20px;
+ }
+ .heading-border{
+background-color: #ffc600;
+    display: inline-block;
+    height: 3px;
+    margin-bottom: 0;
+    margin-top: 0;
+    position: relative;
+    width: 100px;    
+ }
+ .note-event{
+padding: 10px;
+    border: 1px solid #e3e3e3;
+    width: 48%;
+    float: left;
+ }
+ .notice-board{
+border: 5px solid #ffa38e;
+    padding: 30px;
+    color: white;
+    background-color: #2a692ac7;
+    width: 100%;
+    float: left;
+ }
+  .notice-board ul{
+list-style: none;
+    padding: 0px;
+    width: 100%;
+    float: left;
+ }
+  .notice-board ul li{
+font-size: 14px;
+    margin-bottom: 20px;
+    width: 100%;
+    float: left;
+ }
+ .event-list{
+padding: 10px;
+    width: 100%;
+    float: left;
+    border-bottom: 1px solid #e1e1e1;
+ }
+ .event-date{
+width: 80px;
+    float: left;
+    text-align: center;
+    background: #76c568;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 5px;
+ }
+  .event-date p{
+  font-weight: 400;  
+ }
+  .event-date h4{
+  font-weight: 400;
+    font-size: 28px;  
+ }
+  .event-content{
+   width: calc(100% - 110px);
+    float: left;
+    margin-left: 10px;
+    margin-right: 15px; 
+ }
+/*main-banner section ends*/
+ /*campus section starts*/
+ .bg-lightgrey{
+background-color: #f7f7f7;
+ }
+ .about-campus{
+ width: 100%;
+ float: left;
+ padding: 20px;
+ }
+  .about-campus p{
+  color: #65716b;
+  font-size: 16px;
+  margin-top: 15px;
+  line-height: 23px;
+  }
+   .about-campus ul{
+   list-style: none;
+   margin-top: 30px;
+   width: 100%;
+   float: left;
+   }
+.about-campus li{
+   color: #626262; 
+   font-size: 15px;
+   margin-bottom: 8px;
+ }
+  .about-campus li i{
+  color: #68bb59;
+  }
+  .about-year{
+   margin-top: 40px;
+  }
+.about-year h3{
+ font-size: 40px;
+ color: #68bb59;
+ line-height: 0;
+}
+.about-year h5{
+ font-size: 14px;
+ font-weight: 400;
+ margin-top: 20px;
+}
+.about-campus a{
+ padding: 15px;
+ border: none;
+ background-color: #68bb59;
+ color: white;
+ border-radius: 2px;
+ font-size: 14px;
+ margin-top: 25px;
+ float: left;
+ text-decoration: none;
+}
+/*campus section ends*/ 
+/*achievement section starts*/
+.achievement-row {
+  display: flex;              /* ek hi row me lane ke liye */
+  justify-content: space-between; /* columns ke beech equal space */
+  align-items: flex-start;    /* upar se align */
+  flex-wrap: wrap;            /* agar mobile chhoti screen ho to neeche chale jaye */
+}
+
+.width-33 {
+  width: 32%;     /* 3 column layout ke liye */
+}
+
+.achievement-banner img {
+  width: 100%;    /* apne parent ke hisaab se adjust ho */
+  height: auto;
+  border-radius: 5px;
+}
+.achievement a{
+  padding: 10px 14px;
+    background-color: #68bb59;
+    color: white;
+    border-radius: 2px;
+    font-size: 14px;
+    margin-top: 15px;
+    text-decoration: none;
+    float: left;
+}
+/* achievement section ends*/ 
+/*Popular Courses section starts*/
+.Popular-Courses h2{
+color: #064727;
+  font-size: 28px;
+}
+.Popular-Courses p{
+font-size: 14px;
+margin-top: 10px;
+line-height: 25px;
+font-weight: 400;
+}
+.popular-course a {
+  text-decoration: none;
+  color: #064727;
+  float: left;
+  margin-top: 20px;
+}
+
+.bg-yellow{
+background: #ffc252;
+}
+.bg-green{
+background: #90ee90;
+}
+.bg-blue{
+background: #add8e6;
+}
+.bg-grey{
+background: #d3d3d3;
+}
+.course-list{
+text-align: center;
+margin-bottom: 20px;
+padding: 20px 0px;
+width: 90%;
+float: left;
+}
+.course-list i{
+font-size: 20px;
+}
+/* Popular Courses section ends*/ 
+/*placement section starts*/
+.placement {
+  background-image: url(../images/bg.jpg);
+  background-size: cover;            /* fills the area nicely */
+  background-repeat: no-repeat;      /* 🚫 stop repeating */
+  background-position: center center; /* center the image */
+  min-height: 500px;                 /* ensure height is enough */
+  display: flex;
+  align-items: center;
+}
+
+
+.placement-sect{
+padding: 50px;
+}
+.placement-sect h2{
+color: white;
+font-size: 40px;
+letter-spacing: 1px;
+}
+.placement-sect h3{
+color: white;
+font-size: 30px;
+margin-top: 20px;
+}
+.placement-sect h4{
+color:white;
+font-size: 25px;
+margin-top: 10px;
+}
+.placement-sect p{
+color: white;
+font-size: 28px;
+margin-top: 10px;
+}
+ul.placement-company{
+width: 100%;
+float: left;
+padding: 0px;
+}
+.placement-company li{
+width: 25%;
+float: left;
+text-align: center;
+list-style: none;
+}
+.placement-company li img{
+ width: auto; 
+ height: 70px;  
+ max-width: 100%;
+}
+
+/*placement section ends*/ 
+/*galley section starts*/ 
+.gallery{
+width: 100%;
+float: left;
+margin-top: 30px;
+}
+.gallery img{
+height: auto;
+width: 98%;
+}
+/*footer section starts*/
+.footer-section {
+  background-color: #1f2836;
+  padding: 70px 20px;
+  width: 100%;
+  float: left;
+}
+.footer-link h2 {
+  color: #fff;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.footer-link p {
+  color: #fff;
+  line-height: 20px;
+  padding-right: 20px;
+}
+
+/* Social Icons */
+.social-icon {
+  list-style: none;
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  padding: 0;
+}
+
+.social-icon li a {
+  color: #fff;
+  font-size: 18px;
+  display: inline-block;
+  padding: 8px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social-icon li a:hover {
+  transform: scale(1.2);
+}
+.footer-menu{
+padding: 0px;
+    width: 100%;
+    float: left;
+    list-style: none;
+}
+.footer-menu li{
+  width: 50%;
+  float: left;
+  list-style: none;
+  margin-bottom: 10px;
+}
+.footer-menu li a{
+color: #fff;
+text-decoration: none;
+}
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #fff;
+}
+
+.footer-contact li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-contact i {
+  margin-right: 8px;
+  color: #ffd700; /* Gold color icons */
+}
+.newsletter p{
+margin-bottom: 10px;
+color: white;
+}
+.newsletter input{
+width: 100%;
+    float: left;
+    padding: 10px;
+
+}
+.newsletter button{/* ===== Responsive CSS ===== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .container {
+    width: 95%;
+  }
+  .width-50, .width-66, .width-75, .width-33, .width-25 {
+    width: 100% !important; /* Sab sections stack ho jaaye */
+    float: none;
+    margin-bottom: 20px;
+  }
+  .head-menu ul {
+    float: none;
+    text-align: center;
+  }
+  .head-menu ul li {
+    display: inline-block;
+    padding: 10px;
+  }
+  .main-banner {
+    height: auto; /* banner flexible ho jaye */
+  }
+  .placement {
+    flex-direction: column;
+    min-height: auto;
+  }
+  .placement-sect {
+    padding: 20px;
+    text-align: center;
+  }
+  ul.placement-company li {
+    width: 50%;
+    margin-bottom: 20px;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 768px) {
+  .header, .head-left ul, .head-right ul {
+    float: none;
+    text-align: center;
+  }
+  .head-left ul li, .head-right ul li {
+    float: none;
+    display: inline-block;
+    border: none;
+    padding: 8px;
+  }
+  .notification {
+    font-size: 12px;
+  }
+  .main-banner {
+    height: auto;
+  }
+  .about-campus ul {
+    width: 100%;
+    display: block;
+  }
+  .about-campus ul li {
+    width: 100%;
+  }
+  .achievement-row {
+    flex-direction: column;
+  }
+  .course-list {
+    width: 48%;
+    margin: 1%;
+  }
+  .gallery div {
+    width: 48%;
+    margin: 1%;
+  }
+  .footer-section {
+    padding: 40px 20px;
+  }
+  .footer-section .width-25 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+/* Extra Small Mobiles */
+@media (max-width: 480px) {
+  .course-list {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .gallery div {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .heading-text {
+    font-size: 22px;
+  }
+  .about-year h3 {
+    font-size: 28px;
+  }
+  .placement-sect h2 {
+    font-size: 28px;
+  }
+  .placement-sect h3 {
+    font-size: 22px;
+  }
+  .placement-sect h4 {
+    font-size: 18px;
+  }
+  .placement-sect p {
+    font-size: 16px;
+  }
+}
+width: 100%;
+    float: left;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: gold;
+    margin-top: 10px;
+}
+/*footer section ends*/ 
